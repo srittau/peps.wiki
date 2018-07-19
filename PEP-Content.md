@@ -1,0 +1,35 @@
+This page collects ideas for the content of the Type Stubs PEP. Please add and adjust ideas freely.
+
+# Introduction
+
+* [ ] What are type stubs
+* [ ] What this PEP can do for type checker authors
+    * But checkers are free to deviate
+    * But it would be nice if deviation would be documented
+* [ ] What this PEP can do for stub authors
+
+# What constructs are typically supported by type checkers
+
+* [ ] Which import formats
+* [ ] Module-level fields
+* [ ] Function definitions
+* [ ] Class definitions
+* [ ] Aliasing
+* [ ] Platform and Python version checks
+    * Supported boolean and comparison operators
+    * Parentheses and binding
+* [ ] Special features
+    * Enums
+    * `classmethod`, `staticmethod`, `abstractmethod`
+* [ ] How do type checkers handle unknown constructs?
+
+# What goes into a stub file
+
+* [ ] When to include private attributes
+
+# Style Guide
+
+# Existing Tooling
+
+* [ ] Linting: https://github.com/ambv/flake8-pyi
+* [ ] Formatting: https://github.com/ambv/black
