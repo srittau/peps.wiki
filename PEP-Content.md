@@ -10,6 +10,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 
 # What constructs are typically supported by type checkers
 
+* [ ] Stub files can use syntax from newer Python versions
 * [ ] Which import formats
 * [ ] Module-level fields
 * [ ] Function definitions
@@ -28,6 +29,8 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [ ] When to include private attributes
 
 # Style Guide
+
+* [ ] Use latest language features, even for older Python versions (e.g. variable annotations for Py 2 code)
 
 # Existing Tooling
 
