@@ -1,4 +1,4 @@
-This page collects ideas for the content of the Type Stubs PEP. Please add and adjust ideas freely.
+This page collects ideas for the content of the Type Stubs PEP. Please add to and adjust ideas freely.
 
 # Introduction
 
