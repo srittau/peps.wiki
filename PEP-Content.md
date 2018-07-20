@@ -17,7 +17,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
     * Otherwise follows standard import semantics
 * [ ] Module-level fields
 * [ ] Function definitions
-    * Function bodies? (#7)
+    * Function bodies? ([#7](../../issues/7))
 * [ ] Class definitions
     * Nested classes
 * [ ] Aliasing
