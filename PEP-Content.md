@@ -17,7 +17,9 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
     * Otherwise follows standard import semantics
 * [ ] Module-level fields
 * [ ] Function definitions
+    * Function bodies? (#7)
 * [ ] Class definitions
+    * Nested classes
 * [ ] Aliasing
 * [ ] Platform and Python version checks
     * Supported boolean and comparison operators
