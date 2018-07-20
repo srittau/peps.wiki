@@ -30,6 +30,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
     * NamedTuple
     * TypeVar
     * NewType
+* [ ] `__getattr__`, `__setattr__`
 * [ ] How do type checkers handle unknown constructs?
 * [ ] Is `__all__` meaningful in a stub? What does it do?
 
@@ -38,6 +39,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [ ] When to include private attributes
 * [ ] When to annotate `self` and `cls`
 * [ ] Whether to follow documented types or types accepted in reality. (Documentation may say a function takes "a list", but really it accepts any sequence or even iterable. What should the stub do?)
+* [ ] `__getattr__`, `__setattr__`: Don't include if they only allow limited fields
 
 # Style Guide
 
