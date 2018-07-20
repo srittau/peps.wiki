@@ -48,10 +48,3 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 
 * [ ] Linting: https://github.com/ambv/flake8-pyi
 * [ ] Formatting: https://github.com/ambv/black
-
-# Open questions
-(From Jelle) These are a few things I know exist in some existing stubs. Should we completely prohibit them, or do something else?
-
-* [ ] Non-empty function bodies with `raise` statements. I think this is intended to mean "this function may raise exception X", but I don't know of any type checker that uses this information.
-* [ ] Default values that are not `...`. I know pytype chokes on some complicated defaults like bytes literals. Perhaps we should mandate that all default values are `...`, or allow simple values like `None`, `True`, `False`, and integers.
-* [ ] Placement of `# type: ignore`. We've also encountered mypy-pytype incompatibilities here in the past. I think `# type: ignore` should be valid on every line.
