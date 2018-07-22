@@ -40,6 +40,8 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [ ] `__getattr__`, `__setattr__`
 * [ ] How do type checkers handle unknown constructs?
 * [ ] Is `__all__` meaningful in a stub? What does it do?
+* [ ] Forward references don't need quotes or a `__future__` import
+* [ ] How to treat definitions with a leading underscore?
 
 # What goes into a stub file
 
@@ -50,10 +52,21 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 
 # Style Guide
 
-* [ ] Generally follow PEP 8, but with a few changes to make stubs more compact
 * [ ] Use latest language features, even for older Python versions (e.g. variable annotations for Py 2 code)
+* [ ] Generally follow PEP 8, but with a few changes to make stubs more compact
+* [ ] Line length 130 characters
+* [ ] Function bodies should be just `...` (per above) and one the same line as the colon
+* [ ] Don't use empty lines between functions, names, fields on a method or class level
+* [ ] Use one empty line for grouping and between classes (except for body-less classes)
+* [ ] No docstrings
 * [ ] Omit unnecessary details, such as actual default values for function parameters
+* [ ] Use explicit `Optional[]`, instead of a `None` default
+* [ ] Use `float` instead of `Union[int, float]`
+* [ ] Use `Mapping`, `Sequence`, `Iterable` etc. in arguments instead of `List`, `Dict` etc. (if applicable)
 * [ ] Avoid Union return types
+* [ ] Py 2: `unicode` vs `Text`
+* [ ] Don't use quotes around forward references
+* [ ] Use underscores for stub-only aliases
 
 # Existing Tooling
 
