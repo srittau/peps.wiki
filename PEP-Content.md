@@ -3,10 +3,17 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 # Introduction
 
 * [ ] What are type stubs
+    * Reference to PEP 484
 * [ ] What this PEP can do for type checker authors
     * But checkers are free to deviate
     * But it would be nice if deviation would be documented
 * [ ] What this PEP can do for stub authors
+* [ ] Suffix .pyi
+* [ ] Syntax
+    * Regular Python files
+    * Python version?  ([#8](../../issues/8))
+    * Reference to PEP 526
+* [ ] Distributing (reference to PEP 561)
 
 # What constructs are typically supported by type checkers
 
