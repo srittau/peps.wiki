@@ -70,5 +70,14 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 
 # Existing Tooling
 
+## Type Checkers
+
+* [ ] [mypy](http://www.mypy-lang.org/)
+* [ ] [pytype](https://github.com/google/pytype)
+* [ ] [pyre](https://pyre-check.org/)
+* [ ] [PyCharm](https://www.jetbrains.com/pycharm/)
+
+## Other Tools
+
 * [ ] Linting: https://github.com/ambv/flake8-pyi
 * [ ] Formatting: https://github.com/ambv/black
