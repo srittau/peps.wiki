@@ -5,8 +5,8 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [ ] What are type stubs
     * Reference to PEP 484
 * [ ] What this PEP can do for type checker authors
-    * But checkers are free to deviate
-    * But it would be nice if deviation would be documented
+    * Compliant type checkers are free to support additional constructs but should accept all the ones documented here
+    * It would be nice if deviations would be documented
 * [ ] What this PEP can do for stub authors
 * [ ] Suffix .pyi
 * [ ] Syntax
