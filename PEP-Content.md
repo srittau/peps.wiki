@@ -71,11 +71,14 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [ ] Use explicit `Optional[]`, instead of a `None` default
 * [ ] Use `float` instead of `Union[int, float]`
 * [ ] Use `Mapping`, `Sequence`, `Iterable` etc. in arguments instead of `List`, `Dict` etc. (if applicable)
+* [ ] Generally prefer protocols, if available
 * [ ] Avoid Union return types
 * [ ] Py 2: `unicode` vs `Text`
 * [ ] Don't use quotes around forward references
 * [ ] Use underscores for stub-only aliases
 * [ ] # undocumented
+* [ ] Don't include `__all__`
+* [ ] Instances of a private class returned from a function: The stub should contain a public, stub-only class
 
 # Existing Tooling
 
