@@ -4,6 +4,11 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 
 * [ ] What are type stubs
     * Reference to PEP 484
+    * Useful for modules without inline type hints
+        * Because they are not desired
+        * Because the module supports old versions of Python
+        * Because they have not been implemented
+        * Extension modules
 * [ ] What this PEP can do for type checker authors
     * Compliant type checkers are free to support additional constructs but should accept all the ones documented here. Accepting a construct means successfully parsing it; supporting the feature is not mandated.
     * It would be nice if deviations would be documented
@@ -22,6 +27,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [ ] Which import formats
     * `from x import *` re-imports all names from a file
     * `import x as x` or `from x import y as y` re-exports a name
+    * Imported sub-modules are re-exported
     * Otherwise follows standard import semantics
 * [ ] Module-level fields
 * [ ] Function definitions
@@ -39,6 +45,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
     * TypeVar
     * NewType
 * [ ] `__getattr__`, `__setattr__`
+* [ ] Module-level `__getattr__()` means stub in incomplete
 * [ ] How do type checkers handle unknown constructs?
 * [ ] Is `__all__` meaningful in a stub? What does it do?
 * [ ] Forward references don't need quotes or a `__future__` import
