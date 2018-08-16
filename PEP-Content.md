@@ -1,19 +1,22 @@
 This page collects ideas for the content of the Type Stubs PEP. Please add to and adjust ideas freely.
 
-# Introduction
+# Abstract
 
-* [ ] What are type stubs
+* [X] What are type stubs
     * Reference to PEP 484
     * Useful for modules without inline type hints
         * Because they are not desired
         * Because the module supports old versions of Python
         * Because they have not been implemented
         * Extension modules
-* [ ] What this PEP can do for type checker authors
+* [X] What this PEP can do for type checker authors
     * Compliant type checkers are free to support additional constructs but should accept all the ones documented here. Accepting a construct means successfully parsing it; supporting the feature is not mandated.
     * It would be nice if deviations would be documented
-* [ ] What this PEP can do for stub authors
+* [X] What this PEP can do for stub authors
     * Tool that checks stub files for conformity: either an extension to a linter such as flake8-pyi (https://github.com/ambv/flake8-pyi) or something standalone
+
+# General stuff
+
 * [ ] Suffix .pyi
 * [ ] Syntax
     * Regular Python files
