@@ -23,6 +23,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
     * Python version?  ([#8](../../issues/8))
     * Reference to PEP 526
 * [ ] Distributing (reference to PEP 561)
+    * Mention typeshed
 
 # What constructs are typically supported by type checkers
 
