@@ -50,6 +50,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [ ] Is `__all__` meaningful in a stub? What does it do?
 * [ ] Forward references don't need quotes or a `__future__` import
 * [ ] How to treat definitions with a leading underscore?
+* [ ] Callback protocols
 
 # What goes into a stub file
 
