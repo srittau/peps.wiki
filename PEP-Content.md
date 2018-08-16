@@ -79,6 +79,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [ ] # undocumented
 * [ ] Don't include `__all__`
 * [ ] Instances of a private class returned from a function: The stub should contain a public, stub-only class
+* [ ] Use `foo: int` without assignment for module-level attribute
 
 # Existing Tooling
 
