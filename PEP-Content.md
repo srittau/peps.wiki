@@ -15,15 +15,13 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [X] What this PEP can do for stub authors
     * Tool that checks stub files for conformity: either an extension to a linter such as flake8-pyi (https://github.com/ambv/flake8-pyi) or something standalone
 
-# General stuff
+# Syntax
 
 * [ ] Suffix .pyi
 * [ ] Syntax
     * Regular Python files
     * Python version?  ([#8](../../issues/8))
     * Reference to PEP 526
-* [ ] Distributing (reference to PEP 561)
-    * Mention typeshed
 
 # What constructs are typically supported by type checkers
 
@@ -85,6 +83,11 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [ ] Don't include `__all__`
 * [ ] Instances of a private class returned from a function: The stub should contain a public, stub-only class
 * [ ] Use `foo: int` without assignment for module-level attribute
+
+# Distributing
+
+* [ ] reference to PEP 561
+* [ ] Mention typeshed
 
 # Existing Tooling
 
