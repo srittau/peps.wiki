@@ -73,8 +73,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [ ] Omit unnecessary details, such as actual default values for function parameters
 * [ ] Use explicit `Optional[]`, instead of a `None` default
 * [ ] Use `float` instead of `Union[int, float]`
-* [ ] Use `Mapping`, `Sequence`, `Iterable` etc. in arguments instead of `List`, `Dict` etc. (if applicable)
-* [ ] Generally prefer protocols, if available
+* [ ] Prefer protocols and abstract types (`Mapping`, `Sequence`, `Iterable` etc.) in arguments and concrete types (`List`, `Dict` etc.) in return values
 * [ ] Avoid Union return types
 * [ ] Py 2: `unicode` vs `Text`
 * [ ] Py 3 only stubs: Don't use `Text`
