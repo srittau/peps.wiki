@@ -20,7 +20,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [ ] Suffix .pyi
 * [ ] Syntax
     * Regular Python files
-    * Python version?  ([#8](../../issues/8))
+    * Python version?  ([#8](../issues/8))
     * Reference to PEP 526
 
 # What constructs are typically supported by type checkers
@@ -33,7 +33,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
     * Otherwise follows standard import semantics
 * [ ] Module-level fields
 * [ ] Function definitions
-    * Function bodies? ([#7](../../issues/7))
+    * Function bodies? ([#7](../issues/7))
 * [ ] Class definitions
     * Nested classes
 * [ ] Aliasing
