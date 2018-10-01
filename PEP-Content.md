@@ -17,8 +17,8 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 
 # Syntax
 
-* [ ] Suffix .pyi
-* [ ] Syntax
+* [X] Suffix .pyi
+* [X] Syntax
     * Regular Python files
     * Python version?  ([#8](../issues/8))
     * Reference to PEP 526
@@ -86,8 +86,8 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 
 # Distributing
 
-* [ ] reference to PEP 561
-* [ ] Mention typeshed
+* [X] reference to PEP 561
+* [X] Mention typeshed
 
 # Existing Tooling
 
