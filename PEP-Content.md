@@ -61,29 +61,29 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [ ] Whether to follow documented types or types accepted in reality. (Documentation may say a function takes "a list", but really it accepts any sequence or even iterable. What should the stub do?)
 * [ ] `__getattr__`, `__setattr__`: Don't include if they only allow limited fields
 * [ ] `__getattr__`: Include more specific methods and attributes as well
+* [ ] Use underscores for stub-only aliases
+* [ ] # undocumented
 
 # Style Guide
 
-* [ ] Use latest language features, even for older Python versions (e.g. variable annotations for Py 2 code)
-* [ ] Generally follow PEP 8, but with a few changes to make stubs more compact
-* [ ] Line length 130 characters
-* [ ] Function bodies should be just `...` (per above) and one the same line as the colon
-* [ ] Don't use empty lines between functions, names, fields on a method or class level
-* [ ] Use one empty line for grouping and between classes (except for body-less classes)
-* [ ] No docstrings
-* [ ] Omit unnecessary details, such as actual default values for function parameters
-* [ ] Use explicit `Optional[]`, instead of a `None` default
-* [ ] Use `float` instead of `Union[int, float]`
-* [ ] Prefer protocols and abstract types (`Mapping`, `Sequence`, `Iterable` etc.) in arguments and concrete types (`List`, `Dict` etc.) in return values
-* [ ] Avoid Union return types
-* [ ] Py 2: `unicode` vs `Text`
-* [ ] Py 3 only stubs: Don't use `Text`
-* [ ] Don't use quotes around forward references
-* [ ] Use underscores for stub-only aliases
-* [ ] # undocumented
-* [ ] Don't include `__all__`
-* [ ] Instances of a private class returned from a function: The stub should contain a public, stub-only class
-* [ ] Use `foo: int` without assignment for module-level attribute
+* [X] Use latest language features, even for older Python versions (e.g. variable annotations for Py 2 code)
+* [X] Generally follow PEP 8, but with a few changes to make stubs more compact
+* [X] Line length 130 characters
+* [X] Function bodies should be just `...` (per above) and one the same line as the colon
+* [X] Don't use empty lines between functions, names, fields on a method or class level
+* [X] Use one empty line for grouping and between classes (except for body-less classes)
+* [X] No docstrings
+* [X] Omit unnecessary details, such as actual default values for function parameters
+* [X] Use explicit `Optional[]`, instead of a `None` default
+* [X] Use `float` instead of `Union[int, float]`
+* [X] Prefer protocols and abstract types (`Mapping`, `Sequence`, `Iterable` etc.) in arguments and concrete types (`List`, `Dict` etc.) in return values
+* [X] Avoid Union return types
+* [X] Py 2: `unicode` vs `Text`
+* [X] Py 3 only stubs: Don't use `Text`
+* [X] Don't use quotes around forward references
+* [X] Don't include `__all__`
+* [X] Instances of a private class returned from a function: The stub should contain a public, stub-only class
+* [X] Use `foo: int` without assignment for module-level attribute
 
 # Distributing
 
