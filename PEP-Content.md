@@ -47,7 +47,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
     * TypeVar
     * NewType
 * [ ] `__getattr__`, `__setattr__`
-* [ ] Module-level `__getattr__()` means stub in incomplete
+* [ ] Module-level `__getattr__()`
 * [ ] How do type checkers handle unknown constructs?
 * [ ] Is `__all__` meaningful in a stub? What does it do?
 * [ ] Forward references don't need quotes or a `__future__` import
@@ -64,6 +64,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [ ] `__getattr__`: Include more specific methods and attributes as well
 * [ ] Use underscores for stub-only aliases
 * [ ] # undocumented
+* [ ] `__getattr__()` with and without `# incomplete`
 
 # Style Guide
 
