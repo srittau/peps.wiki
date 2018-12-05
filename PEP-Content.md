@@ -53,6 +53,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [ ] Forward references don't need quotes or a `__future__` import
 * [ ] How to treat definitions with a leading underscore?
 * [ ] Callback protocols
+* [ ] Module-level asserts
 
 # What goes into a stub file
 
