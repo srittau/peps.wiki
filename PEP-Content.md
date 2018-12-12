@@ -96,12 +96,12 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 
 ## Type Checkers
 
-* [ ] [mypy](http://www.mypy-lang.org/)
-* [ ] [pytype](https://github.com/google/pytype)
-* [ ] [pyre](https://pyre-check.org/)
-* [ ] [PyCharm](https://www.jetbrains.com/pycharm/)
+* [X] [mypy](http://www.mypy-lang.org/)
+* [X] [pytype](https://github.com/google/pytype)
+* [X] [pyre](https://pyre-check.org/)
+* [X] [PyCharm](https://www.jetbrains.com/pycharm/)
 
 ## Other Tools
 
-* [ ] Linting: https://github.com/ambv/flake8-pyi
-* [ ] Formatting: https://github.com/ambv/black
+* [X] Linting: https://github.com/ambv/flake8-pyi
+* [X] Formatting: https://github.com/ambv/black
