@@ -25,7 +25,6 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 
 # What constructs are typically supported by type checkers
 
-* [ ] Stub files can use syntax from newer Python versions
 * [ ] Which import formats
     * `from x import *` re-imports all names from a file
     * `import x as x` or `from x import y as y` re-exports a name
