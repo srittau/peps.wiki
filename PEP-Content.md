@@ -25,15 +25,15 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 
 # What constructs are typically supported by type checkers
 
-* [ ] Which import formats
+* [X] Which import formats
     * `from x import *` re-imports all names from a file
     * `import x as x` or `from x import y as y` re-exports a name
     * Imported sub-modules are re-exported
     * Otherwise follows standard import semantics
-* [ ] Module-level fields
-* [ ] Function definitions
+* [X] Module-level fields
+* [X] Function definitions
     * Function bodies? ([#7](../issues/7))
-* [ ] Class definitions
+* [X] Class definitions
     * Nested classes
 * [ ] Aliasing
 * [ ] Platform and Python version checks
