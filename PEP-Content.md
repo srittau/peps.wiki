@@ -59,7 +59,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [X] When to include private attributes
 * [X] When to annotate `self` and `cls`
 * [X] Whether to follow documented types or types accepted in reality. (Documentation may say a function takes "a list", but really it accepts any sequence or even iterable. What should the stub do?)
-* [ ] `__getattr__`, `__setattr__`: Don't include if they only allow limited fields
+* [X] `__getattr__`, `__setattr__`: Don't include if they only allow limited fields
 * [ ] `__getattr__`: Include more specific methods and attributes as well
 * [X] Use underscores and/or @typing.type_check_only for stub-only aliases
 * [X] # undocumented
