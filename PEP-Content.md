@@ -35,19 +35,19 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
     * Function bodies? ([#7](../issues/7))
 * [X] Class definitions
     * Nested classes
-* [ ] Aliasing
-* [ ] Platform and Python version checks
+* [X] Aliasing
+* [X] Platform and Python version checks
     * Supported boolean and comparison operators
     * Parentheses and binding
 * [ ] Special features
-    * Enums
-    * `classmethod`, `staticmethod`, `abstractmethod`, `property` (including `.setter`), `overload`, `coroutine`
-    * NamedTuple
-    * TypeVar
-    * NewType
+    * [ ] Enums
+    * [X] `classmethod`, `staticmethod`, `abstractmethod`, `property` (including `.setter`), `overload`, `coroutine`
+    * [ ] NamedTuple
+    * [ ] TypeVar
+    * [ ] NewType
 * [ ] `__getattr__`, `__setattr__`
 * [ ] Module-level `__getattr__()`
-* [ ] How do type checkers handle unknown constructs?
+* [X] How do type checkers handle unknown constructs?
 * [ ] Is `__all__` meaningful in a stub? What does it do?
 * [ ] Forward references don't need quotes or a `__future__` import
 * [ ] How to treat definitions with a leading underscore?
@@ -60,7 +60,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [X] When to annotate `self` and `cls`
 * [X] Whether to follow documented types or types accepted in reality. (Documentation may say a function takes "a list", but really it accepts any sequence or even iterable. What should the stub do?)
 * [X] `__getattr__`, `__setattr__`: Don't include if they only allow limited fields
-* [ ] `__getattr__`: Include more specific methods and attributes as well
+* [X] `__getattr__`: Include more specific methods and attributes as well
 * [X] Use underscores and/or @typing.type_check_only for stub-only aliases
 * [X] # undocumented
 * [X] `__getattr__()` with and without `# incomplete`
