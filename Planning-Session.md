@@ -32,3 +32,6 @@
 #### Supported Constructs > How to treat definitions with a leading underscore?
 #### Supported Constructs > Callback protocols
 #### Supported Constructs > Module-level asserts
+
+# Release Planning
+* Sponsor?
