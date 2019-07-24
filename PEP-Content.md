@@ -50,9 +50,10 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [X] How do type checkers handle unknown constructs?
 * [ ] Is `__all__` meaningful in a stub? What does it do?
 * [ ] Forward references don't need quotes or a `__future__` import
-* [ ] How to treat definitions with a leading underscore?
-* [ ] Callback protocols
+* [X] How to treat definitions with a leading underscore?
+* [X] Callback protocols
 * [ ] Module-level asserts
+* [ ] @dataclass
 
 # What goes into a stub file
 
@@ -64,6 +65,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [X] Use underscores and/or @typing.type_check_only for stub-only aliases
 * [X] # undocumented
 * [X] `__getattr__()` with and without `# incomplete`
+* [ ] Protocols
 
 # Style Guide
 
@@ -85,6 +87,7 @@ This page collects ideas for the content of the Type Stubs PEP. Please add to an
 * [X] Don't include `__all__`
 * [X] Instances of a private class returned from a function: The stub should contain a public, stub-only class
 * [X] Use `foo: int` without assignment for module-level attribute
+* [ ] Use class-based syntax for NamedTuple and TypedDict
 
 # Distributing
 
