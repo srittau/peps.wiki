@@ -34,4 +34,8 @@
 #### Supported Constructs > Module-level asserts
 
 # Release Planning
-* Sponsor?
+1. Finish Writing
+1. Editorial Pass
+1. Find a sponsor?
+1. Submit as PEP
+1. Post publically (typing-sig? python-dev?)
