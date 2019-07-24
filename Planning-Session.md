@@ -1,3 +1,4 @@
+Notes: https://docs.google.com/document/d/1PIOvLZyep1qVqTq5P3wcI6TNe5UkKbR52qHjSZ1EuDU/edit
 # Issues
 #### [NamedTuple, TypedDict and Generated Types](https://github.com/srittau/type-stub-pep/issues/48)
 * Agreed on preferring class-based syntax for NamedTuple and TypedDict
